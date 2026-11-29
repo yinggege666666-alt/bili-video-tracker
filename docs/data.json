@@ -1095,6 +1095,15 @@
           "coin": 443,
           "favorite": 278,
           "share": 135
+        },
+        {
+          "time": "2026-11-29 14:00",
+          "view": 4099,
+          "reply": 66,
+          "like": 271,
+          "coin": 443,
+          "favorite": 278,
+          "share": 135
         }
       ]
     },
@@ -2193,6 +2202,15 @@
           "coin": 571,
           "favorite": 382,
           "share": 59
+        },
+        {
+          "time": "2026-11-29 14:00",
+          "view": 7203,
+          "reply": 99,
+          "like": 543,
+          "coin": 571,
+          "favorite": 382,
+          "share": 59
         }
       ]
     },
@@ -3048,6 +3066,15 @@
           "coin": 989,
           "favorite": 630,
           "share": 110
+        },
+        {
+          "time": "2026-11-29 14:00",
+          "view": 4875,
+          "reply": 271,
+          "like": 905,
+          "coin": 993,
+          "favorite": 634,
+          "share": 110
         }
       ]
     },
@@ -3055,7 +3082,7 @@
       "bvid": "BV1L2yBzhExM",
       "sort_order": 4,
       "title": "【秋叶ComfyUI整合包下载】11月25日发布！全中文配置MiniMaxH3本地部署，最低8G显存玩转AI视频，适配50 40 30显卡，附WIN+MAC版",
-      "owner": "秋枼aaaki",
+      "owner": "comfyui整合包整合",
       "pubdate": 1795593600,
       "history": [
         {
@@ -3516,6 +3543,15 @@
           "coin": 237,
           "favorite": 122,
           "share": 22
+        },
+        {
+          "time": "2026-11-29 14:00",
+          "view": 3208,
+          "reply": 55,
+          "like": 122,
+          "coin": 237,
+          "favorite": 122,
+          "share": 22
         }
       ]
     },
@@ -3903,6 +3939,15 @@
           "coin": 0,
           "favorite": 0,
           "share": 0
+        },
+        {
+          "time": "2026-11-29 14:00",
+          "view": 2050,
+          "reply": 0,
+          "like": 0,
+          "coin": 0,
+          "favorite": 0,
+          "share": 0
         }
       ]
     },
@@ -3910,7 +3955,7 @@
       "bvid": "BV1ec1MzCEXq",
       "sort_order": 6,
       "title": "【秋叶ComfyUI整合包下载】11月28最新发布！全中文配置MiniMaxH3本地部署，最低8G显存玩转AI视频，适配50 40 30显卡，附WIN+MAC版",
-      "owner": "秋䈎aaaki_",
+      "owner": "comfyui怎么安装",
       "pubdate": 1795857233,
       "history": [
         {
@@ -4092,11 +4137,20 @@
           "coin": 115,
           "favorite": 58,
           "share": 12
+        },
+        {
+          "time": "2026-11-29 14:00",
+          "view": 2501,
+          "reply": 26,
+          "like": 59,
+          "coin": 115,
+          "favorite": 58,
+          "share": 12
         }
       ]
     }
   ],
-  "last_update": "2026-11-29 13:23:21",
+  "last_update": "2026-11-29 14:23:29",
   "last_error": "",
   "repo_url": "https://github.com/yinggege666666-alt/bili-video-tracker"
 }
