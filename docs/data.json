@@ -1329,6 +1329,15 @@
           "coin": 443,
           "favorite": 278,
           "share": 135
+        },
+        {
+          "time": "2026-11-30 16:00",
+          "view": 4110,
+          "reply": 66,
+          "like": 271,
+          "coin": 443,
+          "favorite": 278,
+          "share": 135
         }
       ]
     },
@@ -2661,6 +2670,15 @@
           "coin": 724,
           "favorite": 468,
           "share": 139
+        },
+        {
+          "time": "2026-11-30 16:00",
+          "view": 8103,
+          "reply": 128,
+          "like": 625,
+          "coin": 724,
+          "favorite": 468,
+          "share": 139
         }
       ]
     },
@@ -3750,6 +3768,15 @@
           "coin": 1075,
           "favorite": 688,
           "share": 115
+        },
+        {
+          "time": "2026-11-30 16:00",
+          "view": 5861,
+          "reply": 327,
+          "like": 963,
+          "coin": 1076,
+          "favorite": 689,
+          "share": 115
         }
       ]
     },
@@ -4452,6 +4479,15 @@
           "coin": 237,
           "favorite": 123,
           "share": 23
+        },
+        {
+          "time": "2026-11-30 16:00",
+          "view": 3229,
+          "reply": 56,
+          "like": 123,
+          "coin": 237,
+          "favorite": 123,
+          "share": 23
         }
       ]
     },
@@ -5073,6 +5109,15 @@
           "coin": 0,
           "favorite": 0,
           "share": 0
+        },
+        {
+          "time": "2026-11-30 16:00",
+          "view": 2058,
+          "reply": 0,
+          "like": 0,
+          "coin": 0,
+          "favorite": 0,
+          "share": 0
         }
       ]
     },
@@ -5496,11 +5541,20 @@
           "coin": 115,
           "favorite": 58,
           "share": 13
+        },
+        {
+          "time": "2026-11-30 16:00",
+          "view": 2957,
+          "reply": 28,
+          "like": 60,
+          "coin": 115,
+          "favorite": 58,
+          "share": 13
         }
       ]
     }
   ],
-  "last_update": "2026-11-30 15:23:20",
+  "last_update": "2026-11-30 16:23:22",
   "last_error": "",
   "repo_url": "https://github.com/yinggege666666-alt/bili-video-tracker"
 }
