@@ -1302,6 +1302,15 @@
           "coin": 443,
           "favorite": 278,
           "share": 135
+        },
+        {
+          "time": "2026-11-30 13:00",
+          "view": 4110,
+          "reply": 66,
+          "like": 271,
+          "coin": 443,
+          "favorite": 278,
+          "share": 135
         }
       ]
     },
@@ -2607,6 +2616,15 @@
           "coin": 644,
           "favorite": 425,
           "share": 139
+        },
+        {
+          "time": "2026-11-30 13:00",
+          "view": 7962,
+          "reply": 126,
+          "like": 614,
+          "coin": 704,
+          "favorite": 457,
+          "share": 139
         }
       ]
     },
@@ -3669,6 +3687,15 @@
           "coin": 1073,
           "favorite": 686,
           "share": 115
+        },
+        {
+          "time": "2026-11-30 13:00",
+          "view": 5804,
+          "reply": 325,
+          "like": 961,
+          "coin": 1073,
+          "favorite": 686,
+          "share": 115
         }
       ]
     },
@@ -3676,7 +3703,7 @@
       "bvid": "BV1L2yBzhExM",
       "sort_order": 4,
       "title": "【秋叶ComfyUI整合包下载】11月25日发布！全中文配置MiniMaxH3本地部署，最低8G显存玩转AI视频，适配50 40 30显卡，附WIN+MAC版",
-      "owner": "comfyui整合包整合",
+      "owner": "秋枼aaakii",
       "pubdate": 1795593600,
       "history": [
         {
@@ -4344,6 +4371,15 @@
           "coin": 237,
           "favorite": 123,
           "share": 23
+        },
+        {
+          "time": "2026-11-30 13:00",
+          "view": 3224,
+          "reply": 56,
+          "like": 123,
+          "coin": 237,
+          "favorite": 123,
+          "share": 23
         }
       ]
     },
@@ -4938,6 +4974,15 @@
           "coin": 0,
           "favorite": 0,
           "share": 0
+        },
+        {
+          "time": "2026-11-30 13:00",
+          "view": 2058,
+          "reply": 0,
+          "like": 0,
+          "coin": 0,
+          "favorite": 0,
+          "share": 0
         }
       ]
     },
@@ -5334,11 +5379,20 @@
           "coin": 115,
           "favorite": 58,
           "share": 13
+        },
+        {
+          "time": "2026-11-30 13:00",
+          "view": 2953,
+          "reply": 28,
+          "like": 60,
+          "coin": 115,
+          "favorite": 58,
+          "share": 13
         }
       ]
     }
   ],
-  "last_update": "2026-11-30 12:23:23",
+  "last_update": "2026-11-30 13:23:22",
   "last_error": "",
   "repo_url": "https://github.com/yinggege666666-alt/bili-video-tracker"
 }
