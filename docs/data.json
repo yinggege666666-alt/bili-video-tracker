@@ -2925,7 +2925,7 @@
         },
         {
           "time": "2026-12-01 06:00",
-          "view": 8692,
+          "view": 8695,
           "reply": 144,
           "like": 639,
           "coin": 733,
@@ -4149,7 +4149,7 @@
         },
         {
           "time": "2026-12-01 06:00",
-          "view": 6033,
+          "view": 6034,
           "reply": 339,
           "like": 970,
           "coin": 1084,
@@ -6310,7 +6310,7 @@
       ]
     }
   ],
-  "last_update": "2026-12-01 06:23:21",
+  "last_update": "2026-12-01 06:34:10",
   "last_error": "",
   "repo_url": "https://github.com/yinggege666666-alt/bili-video-tracker"
 }
