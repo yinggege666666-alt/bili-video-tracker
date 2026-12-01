@@ -1500,6 +1500,15 @@
           "coin": 443,
           "favorite": 278,
           "share": 135
+        },
+        {
+          "time": "2026-12-01 11:00",
+          "view": 4114,
+          "reply": 66,
+          "like": 271,
+          "coin": 443,
+          "favorite": 278,
+          "share": 135
         }
       ]
     },
@@ -3003,6 +3012,15 @@
           "coin": 739,
           "favorite": 490,
           "share": 146
+        },
+        {
+          "time": "2026-12-01 11:00",
+          "view": 8990,
+          "reply": 169,
+          "like": 656,
+          "coin": 761,
+          "favorite": 505,
+          "share": 146
         }
       ]
     },
@@ -4263,6 +4281,15 @@
           "coin": 1086,
           "favorite": 697,
           "share": 115
+        },
+        {
+          "time": "2026-12-01 11:00",
+          "view": 6064,
+          "reply": 341,
+          "like": 973,
+          "coin": 1086,
+          "favorite": 698,
+          "share": 115
         }
       ]
     },
@@ -5136,6 +5163,15 @@
           "coin": 237,
           "favorite": 123,
           "share": 23
+        },
+        {
+          "time": "2026-12-01 11:00",
+          "view": 3237,
+          "reply": 57,
+          "like": 123,
+          "coin": 237,
+          "favorite": 123,
+          "share": 23
         }
       ]
     },
@@ -5928,6 +5964,15 @@
           "coin": 0,
           "favorite": 0,
           "share": 0
+        },
+        {
+          "time": "2026-12-01 11:00",
+          "view": 2059,
+          "reply": 0,
+          "like": 0,
+          "coin": 0,
+          "favorite": 0,
+          "share": 0
         }
       ]
     },
@@ -6522,11 +6567,38 @@
           "coin": 115,
           "favorite": 58,
           "share": 13
+        },
+        {
+          "time": "2026-12-01 11:00",
+          "view": 2960,
+          "reply": 28,
+          "like": 60,
+          "coin": 115,
+          "favorite": 58,
+          "share": 13
+        }
+      ]
+    },
+    {
+      "bvid": "BV1bm1SzWEA5",
+      "sort_order": 7,
+      "title": "【秋叶ComfyUI整合包】最新秋叶Comfyui全中文界面本地部署教程！支持50 40 30系显卡，Win+Mac一键下载安装（附新秋叶Comfyui整合包）",
+      "owner": "秋旪aaaki-",
+      "pubdate": 1796007600,
+      "history": [
+        {
+          "time": "2026-12-01 11:00",
+          "view": 2302,
+          "reply": 32,
+          "like": 90,
+          "coin": 162,
+          "favorite": 90,
+          "share": 0
         }
       ]
     }
   ],
-  "last_update": "2026-12-01 10:23:22",
+  "last_update": "2026-12-01 11:23:26",
   "last_error": "",
   "repo_url": "https://github.com/yinggege666666-alt/bili-video-tracker"
 }
