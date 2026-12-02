@@ -3573,7 +3573,7 @@
         },
         {
           "time": "2026-12-02 18:00",
-          "view": 10075,
+          "view": 10076,
           "reply": 200,
           "like": 742,
           "coin": 910,
@@ -5121,7 +5121,7 @@
         },
         {
           "time": "2026-12-02 18:00",
-          "view": 6200,
+          "view": 6203,
           "reply": 339,
           "like": 978,
           "coin": 1091,
@@ -8541,8 +8541,8 @@
         },
         {
           "time": "2026-12-02 18:00",
-          "view": 2811,
-          "reply": 40,
+          "view": 2814,
+          "reply": 41,
           "like": 190,
           "coin": 362,
           "favorite": 190,
@@ -8551,7 +8551,7 @@
       ]
     }
   ],
-  "last_update": "2026-12-02 18:23:24",
+  "last_update": "2026-12-02 18:52:16",
   "last_error": "",
   "repo_url": "https://github.com/yinggege666666-alt/bili-video-tracker"
 }
