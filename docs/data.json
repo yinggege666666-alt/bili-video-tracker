@@ -2409,6 +2409,15 @@
           "coin": 443,
           "favorite": 278,
           "share": 135
+        },
+        {
+          "time": "2026-12-05 16:00",
+          "view": 4127,
+          "reply": 66,
+          "like": 271,
+          "coin": 443,
+          "favorite": 278,
+          "share": 135
         }
       ]
     },
@@ -4821,6 +4830,15 @@
           "coin": 914,
           "favorite": 596,
           "share": 147
+        },
+        {
+          "time": "2026-12-05 16:00",
+          "view": 10759,
+          "reply": 201,
+          "like": 744,
+          "coin": 914,
+          "favorite": 596,
+          "share": 147
         }
       ]
     },
@@ -6990,6 +7008,15 @@
           "coin": 1095,
           "favorite": 700,
           "share": 115
+        },
+        {
+          "time": "2026-12-05 16:00",
+          "view": 6259,
+          "reply": 344,
+          "like": 982,
+          "coin": 1095,
+          "favorite": 700,
+          "share": 115
         }
       ]
     },
@@ -8772,6 +8799,15 @@
           "coin": 237,
           "favorite": 123,
           "share": 23
+        },
+        {
+          "time": "2026-12-05 16:00",
+          "view": 3270,
+          "reply": 62,
+          "like": 123,
+          "coin": 237,
+          "favorite": 123,
+          "share": 23
         }
       ]
     },
@@ -10473,6 +10509,15 @@
           "coin": 0,
           "favorite": 0,
           "share": 0
+        },
+        {
+          "time": "2026-12-05 16:00",
+          "view": 2060,
+          "reply": 0,
+          "like": 0,
+          "coin": 0,
+          "favorite": 0,
+          "share": 0
         }
       ]
     },
@@ -11976,6 +12021,15 @@
           "coin": 115,
           "favorite": 58,
           "share": 13
+        },
+        {
+          "time": "2026-12-05 16:00",
+          "view": 2979,
+          "reply": 28,
+          "like": 60,
+          "coin": 115,
+          "favorite": 58,
+          "share": 13
         }
       ]
     },
@@ -12894,11 +12948,20 @@
           "coin": 485,
           "favorite": 259,
           "share": 25
+        },
+        {
+          "time": "2026-12-05 16:00",
+          "view": 3557,
+          "reply": 51,
+          "like": 259,
+          "coin": 485,
+          "favorite": 259,
+          "share": 25
         }
       ]
     }
   ],
-  "last_update": "2026-12-05 15:23:22",
+  "last_update": "2026-12-05 16:23:22",
   "last_error": "",
   "repo_url": "https://github.com/yinggege666666-alt/bili-video-tracker"
 }
