@@ -2859,6 +2859,15 @@
           "coin": 443,
           "favorite": 277,
           "share": 135
+        },
+        {
+          "time": "2026-12-07 19:00",
+          "view": 4129,
+          "reply": 66,
+          "like": 271,
+          "coin": 443,
+          "favorite": 277,
+          "share": 135
         }
       ]
     },
@@ -12588,6 +12597,15 @@
           "coin": 0,
           "favorite": 0,
           "share": 0
+        },
+        {
+          "time": "2026-12-07 19:00",
+          "view": 2063,
+          "reply": 0,
+          "like": 0,
+          "coin": 0,
+          "favorite": 0,
+          "share": 0
         }
       ]
     },
@@ -15823,7 +15841,7 @@
       ]
     }
   ],
-  "last_update": "2026-12-07 18:23:48",
+  "last_update": "2026-12-07 19:23:53",
   "last_error": "获取 BV1JtyazJETH 失败：代理响应中没有 JSON；获取 BV19uyBzdE3y 失败：代理响应中没有 JSON；获取 BV1L2yBzhExM 失败：代理响应中没有 JSON",
   "repo_url": "https://github.com/yinggege666666-alt/bili-video-tracker"
 }
